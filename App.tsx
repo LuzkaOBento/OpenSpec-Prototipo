@@ -4,7 +4,7 @@ import { StyleSheet, View, SafeAreaView } from 'react-native';
 import BreathingCircle from './components/BreathingCircle';
 import TimerControls from './components/TimerControls';
 
-const INITIAL_TIME = 300; // 5 minutos em segundos
+const INITIAL_TIME = 10; // 10 segundos
 
 export default function App() {
   const [isPlaying, setIsPlaying] = useState(false);
